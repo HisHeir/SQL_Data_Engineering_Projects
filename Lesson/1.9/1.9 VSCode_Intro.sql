@@ -1,1 +1,1 @@
-SELECT 45 as bigg;
+SELECT 45 as clown;
